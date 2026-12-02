@@ -1,0 +1,146 @@
+{
+  "cloud": {
+    "source_size": [
+      937,
+      625
+    ],
+    "alpha_bbox": [
+      205,
+      167,
+      731,
+      428
+    ],
+    "crop": [
+      201,
+      163,
+      735,
+      432
+    ],
+    "size": [
+      534,
+      269
+    ],
+    "ratio": 1.9851,
+    "path": "/objects/cloud.webp"
+  },
+  "flower": {
+    "source_size": [
+      561,
+      613
+    ],
+    "alpha_bbox": [
+      97,
+      71,
+      447,
+      538
+    ],
+    "crop": [
+      93,
+      67,
+      451,
+      542
+    ],
+    "size": [
+      358,
+      475
+    ],
+    "ratio": 0.7537,
+    "path": "/objects/flower.webp"
+  },
+  "house": {
+    "source_size": [
+      960,
+      640
+    ],
+    "alpha_bbox": [
+      256,
+      138,
+      693,
+      493
+    ],
+    "crop": [
+      252,
+      134,
+      697,
+      497
+    ],
+    "size": [
+      445,
+      363
+    ],
+    "ratio": 1.2259,
+    "path": "/objects/house.webp"
+  },
+  "star": {
+    "source_size": [
+      999,
+      666
+    ],
+    "alpha_bbox": [
+      285,
+      131,
+      729,
+      517
+    ],
+    "crop": [
+      281,
+      127,
+      733,
+      521
+    ],
+    "size": [
+      452,
+      394
+    ],
+    "ratio": 1.1472,
+    "path": "/objects/star.webp"
+  },
+  "swing": {
+    "source_size": [
+      960,
+      640
+    ],
+    "alpha_bbox": [
+      319,
+      80,
+      637,
+      543
+    ],
+    "crop": [
+      315,
+      76,
+      641,
+      547
+    ],
+    "size": [
+      326,
+      471
+    ],
+    "ratio": 0.6921,
+    "path": "/objects/swing.webp"
+  },
+  "tree": {
+    "source_size": [
+      878,
+      675
+    ],
+    "alpha_bbox": [
+      57,
+      100,
+      759,
+      562
+    ],
+    "crop": [
+      53,
+      96,
+      763,
+      566
+    ],
+    "size": [
+      710,
+      470
+    ],
+    "ratio": 1.5106,
+    "path": "/objects/tree.webp"
+  }
+}
